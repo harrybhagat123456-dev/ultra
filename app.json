@@ -1,0 +1,51 @@
+{
+  "name": "Sparks Ultra Forward Bot",
+  "description": "Telegram Ultra Forward Bot ",
+  "logo": "http://ibb.co/crDfRL1",
+  "keywords": ["Auto Renamer Bot", "Mongo DB"],    
+  "repository": "https://t.me/Spark_Developer",
+  "success_url": "https://t.me/Spark_Developer",
+  "env": {
+      "API_ID": {
+          "description": "Your API ID From my.telegram.org ",
+          "value": "",
+          "required": true
+      },
+      "API_HASH": {
+          "description": "Your API Hash From my.telegram.org ",
+          "value": "",
+          "required": true
+      },
+      "BOT_TOKEN": {
+          "description": "Your Bot Token From @BotFather",
+          "value": "",
+          "required": true
+      },
+      "OWNER_ID": {
+          "description":"Add Your User ID multiple is use space to split",
+          "value": "",
+          "required": true
+      },
+      "BOT_SESSION": {
+          "description":"Your Bot session name.",
+          "value": "Ultra-forward-bot",
+          "required": false           
+      },
+      "DB_URL": {
+          "description": "Your Mongo DB URL Obtained From mongodb.com",
+          "value": "",
+          "required": true
+      },
+      "DB_NAME":{ 
+          "description":"Your Mongo DB Database Name",
+          "value": "Spark_Developer",
+          "required": false
+      }
+  },
+  "buildpacks": [
+      {
+          "url": "heroku/python"
+      }
+  ]
+}
+

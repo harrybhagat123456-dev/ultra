@@ -1,0 +1,7 @@
+pyrofork
+motor
+TgCrypto
+Dnspython
+aiohttp
+pytz
+python-telegram-bot
